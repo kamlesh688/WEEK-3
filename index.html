@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecodeLabs Project 3 | Interactive Web Elements</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="container navbar">
+      <a href="#home" class="logo">DecodeLabs</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="menu-trigger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav class="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="eyebrow">Batch 2026 - Frontend Development</p>
+        <h1>Project 3: Interactive Web Elements</h1>
+        <p>
+          Build a dynamic web experience using JavaScript DOM manipulation,
+          interactive controls, and real-time content updates.
+        </p>
+        <div class="hero-actions">
+          <a href="#requirements" class="btn-primary">View Requirements</a>
+          <a href="#contact" class="btn-secondary">Contact Team</a>
+        </div>
+        <div class="hero-metrics">
+          <article class="metric-card">
+            <h3>100%</h3>
+            <p>Interactive Focus</p>
+          </article>
+          <article class="metric-card">
+            <h3>3</h3>
+            <p>Core Interactions</p>
+          </article>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=80"
+          alt="Responsive design workspace with laptop and mobile"
+        />
+      </div>
+    </div>
+    <div class="container trust-strip">
+      <p>Trusted Layout Patterns</p>
+      <span>Performance Ready</span>
+      <span>WCAG Minded</span>
+      <span>Modern CSS System</span>
+    </div>
+  </section>
+
+  <section class="section about-section" id="about">
+    <div class="container">
+      <p class="section-label">Project Brief</p>
+      <h2>Welcome to the engagement phase</h2>
+      <p class="section-intro">
+        This milestone validates your ability to build pages that respond to users
+        in real time. A professional user experience depends on clear controls,
+        direct feedback, and dynamic behavior.
+      </p>
+      <div class="about-highlights">
+        <article class="highlight-card">
+          <h3>DOM Manipulation</h3>
+          <p>Update text, states, and styling directly based on user actions.</p>
+        </article>
+        <article class="highlight-card">
+          <h3>Interactive Controls</h3>
+          <p>Buttons and toggles trigger meaningful UI behavior with instant feedback.</p>
+        </article>
+        <article class="highlight-card">
+          <h3>Dynamic UI Feedback</h3>
+          <p>Live updates ensure users always see what changed and why.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section skills-section" id="requirements">
+    <div class="container">
+      <p class="section-label">Key Requirements</p>
+      <h2>What this solution demonstrates</h2>
+      <div class="skills-grid">
+        <div class="skill-card">Buttons & Toggles</div>
+        <div class="skill-card">Basic User Interaction</div>
+        <div class="skill-card">Dynamic Content Update</div>
+        <div class="skill-card">Event Listeners</div>
+        <div class="skill-card">DOM Query & Update</div>
+        <div class="skill-card">State-Based UI</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section interaction-section" id="interaction">
+    <div class="container">
+      <p class="section-label">Task 3 Deliverables</p>
+      <h2>Interactive web elements in action</h2>
+      <p class="section-intro">
+        This section directly fulfills the project requirements using JavaScript:
+        toggles, user input interaction, and dynamic UI updates.
+      </p>
+
+      <div class="interaction-grid">
+        <article class="interaction-card js-interaction-card">
+          <h3>1) Theme Toggle</h3>
+          <p>Use a button to toggle between dark and light modes.</p>
+          <button class="btn-secondary js-theme-toggle" type="button">Switch to Light Mode</button>
+          <p class="status-text js-theme-status">Current theme: Dark</p>
+          <p class="mini-label">Accent Palette</p>
+          <div class="accent-actions">
+            <button class="accent-dot js-accent-btn is-active" type="button" data-accent="violet" aria-label="Use violet accent"></button>
+            <button class="accent-dot js-accent-btn" type="button" data-accent="aurora" aria-label="Use aurora accent"></button>
+            <button class="accent-dot js-accent-btn" type="button" data-accent="emerald" aria-label="Use emerald accent"></button>
+            <button class="accent-dot js-accent-btn" type="button" data-accent="sunset" aria-label="Use sunset accent"></button>
+          </div>
+        </article>
+
+        <article class="interaction-card js-interaction-card">
+          <h3>2) Counter Controls</h3>
+          <p>Buttons trigger direct value changes for basic interaction.</p>
+          <p class="counter-value js-counter-value">0</p>
+          <p class="counter-meta js-counter-meta">Keep going to hit a milestone.</p>
+          <div class="counter-progress">
+            <span class="js-counter-progress"></span>
+          </div>
+          <div class="counter-actions">
+            <button class="btn-secondary js-decrement" type="button">-1</button>
+            <button class="btn-primary js-increment" type="button">+1</button>
+            <button class="btn-secondary js-reset" type="button">Reset</button>
+          </div>
+        </article>
+
+        <article class="interaction-card js-interaction-card">
+          <h3>3) Live Text Preview</h3>
+          <p>Input updates content dynamically as the user types.</p>
+          <label for="messageInput">Type your message:</label>
+          <input id="messageInput" class="text-input js-message-input" type="text" placeholder="Frontend Project 3..." />
+          <p class="preview-box js-live-preview">Live preview appears here.</p>
+        </article>
+
+        <article class="interaction-card js-interaction-card">
+          <h3>4) Activity Log (DOM Node Creation)</h3>
+          <p>Every interaction creates a new log line via createElement and appendChild.</p>
+          <button class="btn-secondary js-clear-log" type="button">Clear Activity Log</button>
+          <ul class="activity-log js-activity-log" aria-live="polite"></ul>
+        </article>
+
+        <article class="interaction-card js-interaction-card">
+          <h3>5) Focus Mode</h3>
+          <p>Hide non-essential sections and keep attention on the interactive zone.</p>
+          <button class="btn-primary js-focus-toggle" type="button">Enable Focus Mode</button>
+          <p class="status-text js-focus-status">Focus mode: Off</p>
+        </article>
+
+        <article class="interaction-card js-interaction-card">
+          <h3>6) Motivation Quotes</h3>
+          <p>Generate a fresh developer quote for inspiration while building.</p>
+          <button class="btn-secondary js-quote-btn" type="button">New Quote</button>
+          <p class="preview-box js-quote-text">"Build small, improve daily, ship confidently."</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <p class="section-label">Responsive Screens</p>
+      <h2>How the layout adapts across breakpoints</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img
+            src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=900&q=80"
+            alt="Desktop screen showing wide multi-column layout"
+          />
+          <div class="project-content">
+            <p class="project-tag">Desktop (>= 901px)</p>
+            <h3>Wide Grid Composition</h3>
+            <p>
+              Multi-column sections, larger typography, and generous spacing deliver
+              strong visual balance on bigger displays.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img
+            src="https://images.unsplash.com/photo-1517059224940-d4af9eec41b7?auto=format&fit=crop&w=900&q=80"
+            alt="Tablet layout with adjusted card spacing"
+          />
+          <div class="project-content">
+            <p class="project-tag">Tablet (701px - 900px)</p>
+            <h3>Stacked Hero Layout</h3>
+            <p>
+              The hero reorganizes into a single column while cards maintain clean
+              rhythm and readable line lengths.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img
+            src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=900&q=80"
+            alt="Mobile phone interface with compact navigation"
+          />
+          <div class="project-content">
+            <p class="project-tag">Mobile (<= 700px)</p>
+            <h3>Menu Toggle + Vertical Flow</h3>
+            <p>
+              Navigation converts into a hamburger menu and action buttons stack for
+              thumb-friendly interaction.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section process-section" id="process">
+    <div class="container">
+      <p class="section-label">Implementation Process</p>
+      <h2>How this frontend solution was built</h2>
+      <div class="process-grid">
+        <article class="process-card">
+          <span>01</span>
+          <h3>Set Semantic Structure</h3>
+          <p>Define header, hero, section groups, and footer before styling begins.</p>
+        </article>
+        <article class="process-card">
+          <span>02</span>
+          <h3>Build Layout System</h3>
+          <p>Use CSS Grid and Flexbox with consistent spacing tokens and card patterns.</p>
+        </article>
+        <article class="process-card">
+          <span>03</span>
+          <h3>Add Breakpoints</h3>
+          <p>Apply media queries to adapt nav, sections, typography, and interaction flow.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section premium-section" id="premium">
+    <div class="container">
+      <p class="section-label">Premium UI Layer</p>
+      <h2>More attractive features with only HTML + CSS</h2>
+      <p class="section-intro">
+        This enhanced block adds premium-looking cards, timeline styling, and responsive behavior
+        that scales smoothly across every major screen size.
+      </p>
+      <div class="premium-grid">
+        <article class="premium-card">
+          <p class="premium-badge">Feature 01</p>
+          <h3>Spotlight Banner Layout</h3>
+          <p>Gradient frame, soft glow accents, and clean typography for a premium hero impression.</p>
+        </article>
+        <article class="premium-card">
+          <p class="premium-badge">Feature 02</p>
+          <h3>Glass Surface Components</h3>
+          <p>Modern translucent sections that keep readability while improving depth and visual quality.</p>
+        </article>
+        <article class="premium-card">
+          <p class="premium-badge">Feature 03</p>
+          <h3>Adaptive Content Rhythm</h3>
+          <p>Consistent spacing system with fluid type scale to avoid cramped or oversized content.</p>
+        </article>
+        <article class="premium-card">
+          <p class="premium-badge">Feature 04</p>
+          <h3>Premium CTA Block</h3>
+          <p>High-contrast call-to-action with subtle hover motion to improve interaction confidence.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <p class="section-label">Extra Features</p>
+      <h2>Responsive enhancements with pure CSS</h2>
+      <p class="section-intro">
+        These additions improve visual polish, readability, and usability without JavaScript.
+      </p>
+
+      <div class="feature-pills">
+        <span>Gradient Surfaces</span>
+        <span>Glassmorphism Cards</span>
+        <span>Fluid Typography</span>
+        <span>Hover Micro-Interactions</span>
+        <span>Accessible Focus States</span>
+        <span>CSS-Only Accordion</span>
+      </div>
+
+      <div class="faq-grid">
+        <details>
+          <summary>How is this page fully responsive?</summary>
+          <p>Layouts use CSS Grid and Flexbox with adaptive breakpoints and fluid sizing units.</p>
+        </details>
+        <details>
+          <summary>Is the navigation mobile-friendly?</summary>
+          <p>Yes. It switches to a CSS-only hamburger menu and keeps tap targets at least 44px high.</p>
+        </details>
+        <details>
+          <summary>Are animations performance-safe?</summary>
+          <p>Motion is subtle and uses transform/opacity-friendly effects for smoother rendering.</p>
+        </details>
+        <details>
+          <summary>Does it stay accessible?</summary>
+          <p>Keyboard focus styles, readable contrast, semantic markup, and scalable text are included.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <p class="section-label">Contact</p>
+      <h2>DecodeLabs Project Submission Info</h2>
+      <p class="section-intro">
+        Complete Project 3 successfully to unlock the next development milestones.
+      </p>
+      <div class="contact-box">
+        <p><strong>Email:</strong> decodelabs.tech@gmail.com</p>
+        <p>
+          <strong>Website:</strong>
+          <a href="https://www.decodelabs.tech" target="_blank" rel="noopener noreferrer">
+            www.decodelabs.tech
+          </a>
+        </p>
+        <p>
+          <strong>Phone:</strong> +91 89330 06408
+        </p>
+        <p><strong>Location:</strong> Greater Lucknow, India</p>
+      </div>
+      <div class="cta-banner">
+        <h3>Ready to submit your interactive project?</h3>
+        <p>Use this as your final UI direction and verify each interaction works smoothly.</p>
+        <a href="#home" class="btn-primary js-back-to-top">Back to Top</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 DecodeLabs Industrial Training Kit - Frontend Project 3.</p>
+    </div>
+  </footer>
+  <button class="floating-top-btn js-back-to-top js-floating-top" type="button" aria-label="Scroll back to top">
+    ↑ Top
+  </button>
+  <div class="toast-stack js-toast-stack" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
